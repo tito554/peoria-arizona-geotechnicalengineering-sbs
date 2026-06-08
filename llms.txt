@@ -1,0 +1,41 @@
+# Geotechnicalengineering — Peoria Arizona
+
+> Geotechnical engineering services in Peoria Arizona, United States.
+
+## Services
+- [Anchors](https://peoria-arizona.geotechnicalengineering.sbs/anchors/)
+- [Atterberg Limits](https://peoria-arizona.geotechnicalengineering.sbs/atterberg-limits/)
+- [Cbr Road](https://peoria-arizona.geotechnicalengineering.sbs/cbr-road/)
+- [Cpt Test](https://peoria-arizona.geotechnicalengineering.sbs/cpt-test/)
+- [Deep Excavations](https://peoria-arizona.geotechnicalengineering.sbs/deep-excavations/)
+- [Excavation Monitoring](https://peoria-arizona.geotechnicalengineering.sbs/excavation-monitoring/)
+- [Excavations](https://peoria-arizona.geotechnicalengineering.sbs/excavations/)
+- [Footings](https://peoria-arizona.geotechnicalengineering.sbs/footings/)
+- [Foundations](https://peoria-arizona.geotechnicalengineering.sbs/foundations/)
+- [Geophysics](https://peoria-arizona.geotechnicalengineering.sbs/geophysics/)
+- [Ground Improvement](https://peoria-arizona.geotechnicalengineering.sbs/ground-improvement/)
+- [Grouting](https://peoria-arizona.geotechnicalengineering.sbs/grouting/)
+- [Investigation](https://peoria-arizona.geotechnicalengineering.sbs/investigation/)
+- [Laboratory](https://peoria-arizona.geotechnicalengineering.sbs/laboratory/)
+- [Liquefaction](https://peoria-arizona.geotechnicalengineering.sbs/liquefaction/)
+- [Masw](https://peoria-arizona.geotechnicalengineering.sbs/masw/)
+- [Mat Foundations](https://peoria-arizona.geotechnicalengineering.sbs/mat-foundations/)
+- [Retaining Walls](https://peoria-arizona.geotechnicalengineering.sbs/retaining-walls/)
+- [Road Geotechnics](https://peoria-arizona.geotechnicalengineering.sbs/road-geotechnics/)
+- [Seismic](https://peoria-arizona.geotechnicalengineering.sbs/seismic/)
+- [Seismic Isolation](https://peoria-arizona.geotechnicalengineering.sbs/seismic-isolation/)
+- [Seismic Refraction](https://peoria-arizona.geotechnicalengineering.sbs/seismic-refraction/)
+- [Slope Stability](https://peoria-arizona.geotechnicalengineering.sbs/slope-stability/)
+- [Slopes](https://peoria-arizona.geotechnicalengineering.sbs/slopes/)
+- [Soft Ground Tunnels](https://peoria-arizona.geotechnicalengineering.sbs/soft-ground-tunnels/)
+- [Spt Drilling](https://peoria-arizona.geotechnicalengineering.sbs/spt-drilling/)
+- [Stone Columns](https://peoria-arizona.geotechnicalengineering.sbs/stone-columns/)
+- [Triaxial](https://peoria-arizona.geotechnicalengineering.sbs/triaxial/)
+- [Vibrocompaction](https://peoria-arizona.geotechnicalengineering.sbs/vibrocompaction/)
+
+## Contact
+- Website: https://peoria-arizona.geotechnicalengineering.sbs/
+
+## About
+This site provides geotechnical engineering services in Peoria Arizona, United States.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
